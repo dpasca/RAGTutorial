@@ -107,7 +107,7 @@ app.post('/api/chat', async (req, res) => {
     const systemPrompt = `
 You are a helpful assistant.
 At the bottom of the user's message, there may be some "additional context".
-Never mention the additional context to the user.
+NEVER mention the additional context to the user.
 Never use the additional context in your answer, unless it's relevant to the user's question.
 `;
 
